@@ -1,0 +1,123 @@
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to right, rgb(21, 255, 0), rgb(255, 255, 255));
+}
+
+.header{
+    width: 100%;
+    height: 40px;
+    background: rgb(0, 255, 119);
+    color: rgb(255, 162, 0);
+    text-align: center;
+    background: linear-gradient(to right, rgb(21, 255, 0), rgb(255, 255, 255));
+    padding-top: 10px;
+}
+
+.div {
+    width: 250px;
+    height: 50px;
+
+    position: fixed;
+    bottom: 20px;          /* Отступ снизу */
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-radius: 20px;
+    border: none;
+    padding-top: 5px;
+}
+
+.div1{
+    width: 100%;
+    height: 100%;
+    margin-top: 10px;
+    margin-left: 24px;
+    /* margin: auto; */
+    padding-top: 5px;
+    /* margin-top: 20px; */
+    text-align: center;
+    border-radius: 12px;
+    /* background: linear-gradient(to right, rgb(0, 255, 106), rgb(0, 255, 0)); */
+    padding-left: 10px;
+    background: transparent;
+    color: aliceblue
+}
+
+.input{
+    width: 150px;
+    height: 35px;
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(0, 201, 0);
+    margin: auto;
+    margin-top: 5px;
+    margin-left: 23px;
+    border: none;
+    color: aliceblue;
+    padding-left: 10px;
+}
+
+input::placeholder {
+    color: rgb(169, 212, 133);
+}
+
+input:focus {
+    outline: 2px solid #ffffff;
+}
+
+.button {
+    width: 35px;
+    height: 35px;
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(0, 201, 0);
+    color: aliceblue;
+    margin-left: 12px;
+    margin-top: 5px;
+
+    transition: transform 0.15s ease;
+}
+
+.button:active,
+.button.click {
+    transform: scale(0.85);
+}
+
+.button {
+    transition: transform 0.2s ease-in-out;
+}
+
+.message {
+    background: #02ffa2cc;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 12px;
+    width: fit-content;
+    max-width: 70%;
+    height: 30px;
+    margin: 10px;
+    margin-left: auto;
+    word-break: break-word;
+    margin-left: 8px;
+}
+
+.message-text {
+    font-size: 16px;
+}
+
+.message-time {
+    font-size: 10px;
+    color: rgba(255,255,255,.7);
+    margin-left: 8px;
+    vertical-align: bottom;
+}
+
